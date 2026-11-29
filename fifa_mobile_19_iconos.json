@@ -1,0 +1,2326 @@
+{
+  "_readme": "FIFA Mobile 19 icon cards (source == ICONS). FM19 publishes no icon catalogue and no career facts, so this database contains only what the card payload provides: identity, card, engine stats and the real boost. The tier is inferred from the background code (B3 Icon, B4 Prime Icon, B5 WC Icon) and is not a published field.",
+  "metadata": {
+    "title": "FIFA Mobile 19 (Season 3) - Icons",
+    "total_cards": 34,
+    "counts_by_tier": {
+      "Icon": 14,
+      "Prime Icon": 19,
+      "WC Icon": 1
+    },
+    "counts_by_boost": {
+      "attacking": 5,
+      "holding": 3,
+      "secondstriker": 3,
+      "number1": 2,
+      "dribbling": 2,
+      "agility": 2,
+      "ball control": 2,
+      "acceleration": 1,
+      "reactions": 1,
+      "aggression": 1,
+      "speed": 1,
+      "marking": 1,
+      "interceptions": 1,
+      "shot power": 1,
+      "strength": 1,
+      "diving": 1,
+      "long shoots": 1,
+      "counter": 1,
+      "captain": 1,
+      "vision": 1,
+      "reflexes": 1,
+      "finishing": 1
+    },
+    "source": "https://renderz.app/19/player/{card_id}/__data.json",
+    "generated_at": "2026-11-29T19:00:13.497274+00:00"
+  },
+  "schema": {
+    "card_id": "string - 8 digit FM19 card id",
+    "name.short": "string ASCII, original kept in name.original",
+    "card.tier": "string - inferred from background_code",
+    "card.ovr": "int - engine rating, not capped at 99",
+    "stats.primary": "object - 6 averages",
+    "stats.detailed": "object - 32 raw attributes"
+  },
+  "players": [
+    {
+      "card_id": "19500584",
+      "fifa_id": 500584,
+      "name": {
+        "short": "Luis Figo",
+        "original": "Luís Figo"
+      },
+      "card": {
+        "ovr": 89,
+        "position": "RW",
+        "club": "Real Madrid",
+        "nation": "Portugal",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "acceleration",
+      "total_stats": 2197,
+      "player_file": "p5589_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 94,
+          "shooting": 88,
+          "passing": 91,
+          "agility": 91,
+          "defending": 42,
+          "physical": 78
+        },
+        "detailed": {
+          "acceleration": 96,
+          "aggression": 81,
+          "agility": 90,
+          "awareness": 41,
+          "ball_control": 95,
+          "balance": 80,
+          "crossing": 94,
+          "curve": 80,
+          "dribbling": 97,
+          "finishing": 92,
+          "free_kick": 83,
+          "gk_diving": 12,
+          "gk_kicking": 6,
+          "gk_positioning": 13,
+          "handling": 10,
+          "heading": 65,
+          "jumping": 77,
+          "long_passing": 88,
+          "long_shot": 88,
+          "marking": 33,
+          "penalties": 84,
+          "positioning": 90,
+          "reactions": 88,
+          "reflexes": 12,
+          "shot_power": 84,
+          "slide_tackle": 40,
+          "short_passing": 94,
+          "sprint_speed": 93,
+          "strength": 77,
+          "standing_tackle": 42,
+          "vision": 93,
+          "volleys": 79
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19500584"
+      }
+    },
+    {
+      "card_id": "19502190",
+      "fifa_id": 502190,
+      "name": {
+        "short": "Yashin",
+        "original": "Yashin"
+      },
+      "card": {
+        "ovr": 89,
+        "position": "GK",
+        "club": "Muller Iceon United",
+        "nation": "Russia",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "number1",
+      "total_stats": 1589,
+      "player_file": "p238193_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 93,
+          "shooting": 92,
+          "passing": 85,
+          "agility": 93,
+          "defending": 73,
+          "physical": 83
+        },
+        "detailed": {
+          "acceleration": 67,
+          "aggression": 61,
+          "agility": 81,
+          "awareness": 41,
+          "ball_control": 41,
+          "balance": 66,
+          "crossing": 31,
+          "curve": 23,
+          "dribbling": 23,
+          "finishing": 13,
+          "free_kick": 28,
+          "gk_diving": 93,
+          "gk_kicking": 73,
+          "gk_positioning": 92,
+          "handling": 85,
+          "heading": 18,
+          "jumping": 89,
+          "long_passing": 31,
+          "long_shot": 21,
+          "marking": 19,
+          "penalties": 44,
+          "positioning": 32,
+          "reactions": 89,
+          "reflexes": 93,
+          "shot_power": 34,
+          "slide_tackle": 18,
+          "short_passing": 32,
+          "sprint_speed": 55,
+          "strength": 79,
+          "standing_tackle": 19,
+          "vision": 77,
+          "volleys": 21
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502190"
+      }
+    },
+    {
+      "card_id": "19502762",
+      "fifa_id": 502762,
+      "name": {
+        "short": "Zanetti",
+        "original": "Zanetti"
+      },
+      "card": {
+        "ovr": 89,
+        "position": "RB",
+        "club": "Inter",
+        "nation": "Argentina",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "reactions",
+      "total_stats": 2236,
+      "player_file": "p1041_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 87,
+          "shooting": 65,
+          "passing": 91,
+          "agility": 86,
+          "defending": 92,
+          "physical": 74
+        },
+        "detailed": {
+          "acceleration": 87,
+          "aggression": 87,
+          "agility": 80,
+          "awareness": 97,
+          "ball_control": 96,
+          "balance": 83,
+          "crossing": 101,
+          "curve": 65,
+          "dribbling": 82,
+          "finishing": 61,
+          "free_kick": 63,
+          "gk_diving": 5,
+          "gk_kicking": 9,
+          "gk_positioning": 12,
+          "handling": 8,
+          "heading": 86,
+          "jumping": 49,
+          "long_passing": 92,
+          "long_shot": 50,
+          "marking": 93,
+          "penalties": 68,
+          "positioning": 87,
+          "reactions": 94,
+          "reflexes": 7,
+          "shot_power": 76,
+          "slide_tackle": 93,
+          "short_passing": 101,
+          "sprint_speed": 87,
+          "strength": 81,
+          "standing_tackle": 94,
+          "vision": 83,
+          "volleys": 59
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502762"
+      }
+    },
+    {
+      "card_id": "19500586",
+      "fifa_id": 500586,
+      "name": {
+        "short": "Desailly",
+        "original": "Desailly"
+      },
+      "card": {
+        "ovr": 88,
+        "position": "CB",
+        "club": "Milan",
+        "nation": "France",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "aggression",
+      "total_stats": 1936,
+      "player_file": "p1116_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 87,
+          "shooting": 50,
+          "passing": 64,
+          "agility": 66,
+          "defending": 90,
+          "physical": 92
+        },
+        "detailed": {
+          "acceleration": 87,
+          "aggression": 93,
+          "agility": 66,
+          "awareness": 91,
+          "ball_control": 73,
+          "balance": 63,
+          "crossing": 41,
+          "curve": 43,
+          "dribbling": 51,
+          "finishing": 37,
+          "free_kick": 38,
+          "gk_diving": 11,
+          "gk_kicking": 7,
+          "gk_positioning": 10,
+          "handling": 9,
+          "heading": 90,
+          "jumping": 91,
+          "long_passing": 68,
+          "long_shot": 56,
+          "marking": 91,
+          "penalties": 48,
+          "positioning": 50,
+          "reactions": 87,
+          "reflexes": 11,
+          "shot_power": 71,
+          "slide_tackle": 89,
+          "short_passing": 77,
+          "sprint_speed": 87,
+          "strength": 94,
+          "standing_tackle": 90,
+          "vision": 69,
+          "volleys": 47
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19500586"
+      }
+    },
+    {
+      "card_id": "19502184",
+      "fifa_id": 502184,
+      "name": {
+        "short": "Overmars",
+        "original": "Overmars"
+      },
+      "card": {
+        "ovr": 88,
+        "position": "LW",
+        "club": "Ajax",
+        "nation": "Holland",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "speed",
+      "total_stats": 2072,
+      "player_file": "p5681_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 99,
+          "shooting": 84,
+          "passing": 82,
+          "agility": 91,
+          "defending": 44,
+          "physical": 57
+        },
+        "detailed": {
+          "acceleration": 100,
+          "aggression": 56,
+          "agility": 92,
+          "awareness": 50,
+          "ball_control": 90,
+          "balance": 88,
+          "crossing": 92,
+          "curve": 83,
+          "dribbling": 93,
+          "finishing": 86,
+          "free_kick": 66,
+          "gk_diving": 11,
+          "gk_kicking": 13,
+          "gk_positioning": 7,
+          "handling": 9,
+          "heading": 52,
+          "jumping": 60,
+          "long_passing": 76,
+          "long_shot": 85,
+          "marking": 43,
+          "penalties": 68,
+          "positioning": 89,
+          "reactions": 91,
+          "reflexes": 11,
+          "shot_power": 83,
+          "slide_tackle": 37,
+          "short_passing": 84,
+          "sprint_speed": 98,
+          "strength": 56,
+          "standing_tackle": 45,
+          "vision": 82,
+          "volleys": 76
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502184"
+      }
+    },
+    {
+      "card_id": "19502191",
+      "fifa_id": 502191,
+      "name": {
+        "short": "Maldini",
+        "original": "Maldini"
+      },
+      "card": {
+        "ovr": 88,
+        "position": "CB",
+        "club": "Milan",
+        "nation": "Italy",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "marking",
+      "total_stats": 1993,
+      "player_file": "p1109_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 89,
+          "shooting": 53,
+          "passing": 73,
+          "agility": 68,
+          "defending": 94,
+          "physical": 79
+        },
+        "detailed": {
+          "acceleration": 90,
+          "aggression": 70,
+          "agility": 68,
+          "awareness": 94,
+          "ball_control": 68,
+          "balance": 72,
+          "crossing": 79,
+          "curve": 36,
+          "dribbling": 58,
+          "finishing": 55,
+          "free_kick": 31,
+          "gk_diving": 10,
+          "gk_kicking": 9,
+          "gk_positioning": 12,
+          "handling": 6,
+          "heading": 95,
+          "jumping": 86,
+          "long_passing": 79,
+          "long_shot": 39,
+          "marking": 94,
+          "penalties": 54,
+          "positioning": 36,
+          "reactions": 87,
+          "reflexes": 10,
+          "shot_power": 75,
+          "slide_tackle": 94,
+          "short_passing": 84,
+          "sprint_speed": 89,
+          "strength": 83,
+          "standing_tackle": 95,
+          "vision": 70,
+          "volleys": 65
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502191"
+      }
+    },
+    {
+      "card_id": "19502767",
+      "fifa_id": 502767,
+      "name": {
+        "short": "Petit",
+        "original": "Petit"
+      },
+      "card": {
+        "ovr": 88,
+        "position": "CDM",
+        "club": "AS Monaco",
+        "nation": "France",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "interceptions",
+      "total_stats": 2278,
+      "player_file": "p1620_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 78,
+          "shooting": 79,
+          "passing": 83,
+          "agility": 80,
+          "defending": 89,
+          "physical": 90
+        },
+        "detailed": {
+          "acceleration": 79,
+          "aggression": 97,
+          "agility": 78,
+          "awareness": 95,
+          "ball_control": 88,
+          "balance": 73,
+          "crossing": 73,
+          "curve": 73,
+          "dribbling": 73,
+          "finishing": 71,
+          "free_kick": 71,
+          "gk_diving": 12,
+          "gk_kicking": 15,
+          "gk_positioning": 14,
+          "handling": 11,
+          "heading": 79,
+          "jumping": 79,
+          "long_passing": 87,
+          "long_shot": 88,
+          "marking": 88,
+          "penalties": 64,
+          "positioning": 80,
+          "reactions": 89,
+          "reflexes": 11,
+          "shot_power": 89,
+          "slide_tackle": 89,
+          "short_passing": 93,
+          "sprint_speed": 77,
+          "strength": 92,
+          "standing_tackle": 93,
+          "vision": 82,
+          "volleys": 75
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502767"
+      }
+    },
+    {
+      "card_id": "19500588",
+      "fifa_id": 500588,
+      "name": {
+        "short": "Larsson",
+        "original": "Larsson"
+      },
+      "card": {
+        "ovr": 87,
+        "position": "ST",
+        "club": "Celtic",
+        "nation": "Sweden",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "shot power",
+      "total_stats": 2166,
+      "player_file": "p52241_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 88,
+          "shooting": 91,
+          "passing": 78,
+          "agility": 85,
+          "defending": 49,
+          "physical": 74
+        },
+        "detailed": {
+          "acceleration": 90,
+          "aggression": 71,
+          "agility": 85,
+          "awareness": 50,
+          "ball_control": 88,
+          "balance": 78,
+          "crossing": 77,
+          "curve": 82,
+          "dribbling": 83,
+          "finishing": 91,
+          "free_kick": 80,
+          "gk_diving": 13,
+          "gk_kicking": 7,
+          "gk_positioning": 10,
+          "handling": 12,
+          "heading": 95,
+          "jumping": 86,
+          "long_passing": 74,
+          "long_shot": 86,
+          "marking": 32,
+          "penalties": 91,
+          "positioning": 102,
+          "reactions": 90,
+          "reflexes": 11,
+          "shot_power": 88,
+          "slide_tackle": 41,
+          "short_passing": 81,
+          "sprint_speed": 86,
+          "strength": 70,
+          "standing_tackle": 44,
+          "vision": 79,
+          "volleys": 93
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19500588"
+      }
+    },
+    {
+      "card_id": "19502185",
+      "fifa_id": 502185,
+      "name": {
+        "short": "Campbell",
+        "original": "Campbell"
+      },
+      "card": {
+        "ovr": 87,
+        "position": "CB",
+        "club": "Arsenal",
+        "nation": "England",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "strength",
+      "total_stats": 1820,
+      "player_file": "p388_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 87,
+          "shooting": 44,
+          "passing": 58,
+          "agility": 61,
+          "defending": 91,
+          "physical": 94
+        },
+        "detailed": {
+          "acceleration": 85,
+          "aggression": 91,
+          "agility": 58,
+          "awareness": 90,
+          "ball_control": 60,
+          "balance": 61,
+          "crossing": 49,
+          "curve": 33,
+          "dribbling": 52,
+          "finishing": 42,
+          "free_kick": 16,
+          "gk_diving": 11,
+          "gk_kicking": 12,
+          "gk_positioning": 5,
+          "handling": 7,
+          "heading": 92,
+          "jumping": 91,
+          "long_passing": 59,
+          "long_shot": 38,
+          "marking": 92,
+          "penalties": 37,
+          "positioning": 44,
+          "reactions": 88,
+          "reflexes": 9,
+          "shot_power": 62,
+          "slide_tackle": 94,
+          "short_passing": 78,
+          "sprint_speed": 89,
+          "strength": 98,
+          "standing_tackle": 89,
+          "vision": 55,
+          "volleys": 33
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502185"
+      }
+    },
+    {
+      "card_id": "19500587",
+      "fifa_id": 500587,
+      "name": {
+        "short": "Lehmann",
+        "original": "Lehmann"
+      },
+      "card": {
+        "ovr": 86,
+        "position": "GK",
+        "club": "FC Schalke 04",
+        "nation": "Germany",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "diving",
+      "total_stats": 1422,
+      "player_file": "p805_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 89,
+          "shooting": 85,
+          "passing": 86,
+          "agility": 91,
+          "defending": 84,
+          "physical": 77
+        },
+        "detailed": {
+          "acceleration": 61,
+          "aggression": 81,
+          "agility": 56,
+          "awareness": 29,
+          "ball_control": 23,
+          "balance": 48,
+          "crossing": 11,
+          "curve": 12,
+          "dribbling": 11,
+          "finishing": 15,
+          "free_kick": 10,
+          "gk_diving": 89,
+          "gk_kicking": 84,
+          "gk_positioning": 85,
+          "handling": 86,
+          "heading": 43,
+          "jumping": 80,
+          "long_passing": 17,
+          "long_shot": 16,
+          "marking": 12,
+          "penalties": 26,
+          "positioning": 23,
+          "reactions": 84,
+          "reflexes": 91,
+          "shot_power": 44,
+          "slide_tackle": 10,
+          "short_passing": 30,
+          "sprint_speed": 63,
+          "strength": 83,
+          "standing_tackle": 14,
+          "vision": 70,
+          "volleys": 15
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19500587"
+      }
+    },
+    {
+      "card_id": "19502186",
+      "fifa_id": 502186,
+      "name": {
+        "short": "Gattuso",
+        "original": "Gattuso"
+      },
+      "card": {
+        "ovr": 86,
+        "position": "CDM",
+        "club": "Milan",
+        "nation": "Italy",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "holding",
+      "total_stats": 2017,
+      "player_file": "p4202_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 76,
+          "shooting": 63,
+          "passing": 70,
+          "agility": 75,
+          "defending": 88,
+          "physical": 87
+        },
+        "detailed": {
+          "acceleration": 78,
+          "aggression": 99,
+          "agility": 72,
+          "awareness": 95,
+          "ball_control": 75,
+          "balance": 83,
+          "crossing": 54,
+          "curve": 47,
+          "dribbling": 66,
+          "finishing": 58,
+          "free_kick": 35,
+          "gk_diving": 8,
+          "gk_kicking": 8,
+          "gk_positioning": 11,
+          "handling": 7,
+          "heading": 62,
+          "jumping": 68,
+          "long_passing": 76,
+          "long_shot": 64,
+          "marking": 91,
+          "penalties": 59,
+          "positioning": 61,
+          "reactions": 95,
+          "reflexes": 5,
+          "shot_power": 76,
+          "slide_tackle": 92,
+          "short_passing": 81,
+          "sprint_speed": 74,
+          "strength": 90,
+          "standing_tackle": 93,
+          "vision": 76,
+          "volleys": 58
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502186"
+      }
+    },
+    {
+      "card_id": "19500585",
+      "fifa_id": 500585,
+      "name": {
+        "short": "Litmanen",
+        "original": "Litmanen"
+      },
+      "card": {
+        "ovr": 85,
+        "position": "CAM",
+        "club": "Ajax",
+        "nation": "Finland",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "dribbling",
+      "total_stats": 2027,
+      "player_file": "p5673_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 79,
+          "shooting": 88,
+          "passing": 86,
+          "agility": 88,
+          "defending": 37,
+          "physical": 52
+        },
+        "detailed": {
+          "acceleration": 79,
+          "aggression": 22,
+          "agility": 85,
+          "awareness": 48,
+          "ball_control": 95,
+          "balance": 76,
+          "crossing": 81,
+          "curve": 85,
+          "dribbling": 87,
+          "finishing": 89,
+          "free_kick": 80,
+          "gk_diving": 14,
+          "gk_kicking": 9,
+          "gk_positioning": 5,
+          "handling": 15,
+          "heading": 75,
+          "jumping": 54,
+          "long_passing": 80,
+          "long_shot": 88,
+          "marking": 28,
+          "penalties": 88,
+          "positioning": 97,
+          "reactions": 92,
+          "reflexes": 7,
+          "shot_power": 82,
+          "slide_tackle": 21,
+          "short_passing": 91,
+          "sprint_speed": 79,
+          "strength": 71,
+          "standing_tackle": 25,
+          "vision": 90,
+          "volleys": 89
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19500585"
+      }
+    },
+    {
+      "card_id": "19502763",
+      "fifa_id": 502763,
+      "name": {
+        "short": "Crespo",
+        "original": "Crespo"
+      },
+      "card": {
+        "ovr": 85,
+        "position": "ST",
+        "club": "Parma",
+        "nation": "Argentina",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "agility",
+      "total_stats": 2043,
+      "player_file": "p7512_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 89,
+          "shooting": 89,
+          "passing": 70,
+          "agility": 86,
+          "defending": 41,
+          "physical": 70
+        },
+        "detailed": {
+          "acceleration": 90,
+          "aggression": 49,
+          "agility": 89,
+          "awareness": 32,
+          "ball_control": 87,
+          "balance": 83,
+          "crossing": 76,
+          "curve": 70,
+          "dribbling": 87,
+          "finishing": 94,
+          "free_kick": 60,
+          "gk_diving": 10,
+          "gk_kicking": 14,
+          "gk_positioning": 12,
+          "handling": 15,
+          "heading": 93,
+          "jumping": 84,
+          "long_passing": 57,
+          "long_shot": 82,
+          "marking": 32,
+          "penalties": 87,
+          "positioning": 88,
+          "reactions": 86,
+          "reflexes": 5,
+          "shot_power": 89,
+          "slide_tackle": 31,
+          "short_passing": 72,
+          "sprint_speed": 88,
+          "strength": 77,
+          "standing_tackle": 34,
+          "vision": 80,
+          "volleys": 90
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502763"
+      }
+    },
+    {
+      "card_id": "19502768",
+      "fifa_id": 502768,
+      "name": {
+        "short": "Nakata",
+        "original": "Nakata"
+      },
+      "card": {
+        "ovr": 85,
+        "position": "CAM",
+        "club": "Roma",
+        "nation": "Japan",
+        "tier": "Icon",
+        "background_code": "B3",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "long shoots",
+      "total_stats": 2173,
+      "player_file": "p13383_ICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 87,
+          "shooting": 82,
+          "passing": 87,
+          "agility": 88,
+          "defending": 62,
+          "physical": 56
+        },
+        "detailed": {
+          "acceleration": 89,
+          "aggression": 30,
+          "agility": 89,
+          "awareness": 73,
+          "ball_control": 91,
+          "balance": 87,
+          "crossing": 80,
+          "curve": 85,
+          "dribbling": 87,
+          "finishing": 77,
+          "free_kick": 83,
+          "gk_diving": 9,
+          "gk_kicking": 12,
+          "gk_positioning": 11,
+          "handling": 7,
+          "heading": 70,
+          "jumping": 62,
+          "long_passing": 85,
+          "long_shot": 86,
+          "marking": 53,
+          "penalties": 90,
+          "positioning": 78,
+          "reactions": 89,
+          "reflexes": 13,
+          "shot_power": 89,
+          "slide_tackle": 57,
+          "short_passing": 89,
+          "sprint_speed": 86,
+          "strength": 71,
+          "standing_tackle": 62,
+          "vision": 92,
+          "volleys": 91
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502768"
+      }
+    },
+    {
+      "card_id": "19503121",
+      "fifa_id": 503121,
+      "name": {
+        "short": "Matthaus",
+        "original": "Matthäus"
+      },
+      "card": {
+        "ovr": 99,
+        "position": "CDM",
+        "club": "Bayern Munchen",
+        "nation": "Germany",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "holding",
+      "total_stats": 3394,
+      "player_file": "p191189_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 124,
+          "shooting": 115,
+          "passing": 126,
+          "agility": 113,
+          "defending": 129,
+          "physical": 116
+        },
+        "detailed": {
+          "acceleration": 127,
+          "aggression": 132,
+          "agility": 107,
+          "awareness": 136,
+          "ball_control": 121,
+          "balance": 110,
+          "crossing": 108,
+          "curve": 102,
+          "dribbling": 102,
+          "finishing": 105,
+          "free_kick": 116,
+          "gk_diving": 33,
+          "gk_kicking": 28,
+          "gk_positioning": 26,
+          "handling": 33,
+          "heading": 108,
+          "jumping": 98,
+          "long_passing": 135,
+          "long_shot": 125,
+          "marking": 130,
+          "penalties": 125,
+          "positioning": 114,
+          "reactions": 134,
+          "reflexes": 30,
+          "shot_power": 121,
+          "slide_tackle": 134,
+          "short_passing": 135,
+          "sprint_speed": 122,
+          "strength": 117,
+          "standing_tackle": 136,
+          "vision": 129,
+          "volleys": 115
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19503121"
+      }
+    },
+    {
+      "card_id": "19502393",
+      "fifa_id": 502393,
+      "name": {
+        "short": "Cruyff",
+        "original": "Cruyff"
+      },
+      "card": {
+        "ovr": 98,
+        "position": "CAM",
+        "club": "Ajax",
+        "nation": "Holland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "counter",
+      "total_stats": 3171,
+      "player_file": "p190045_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 130,
+          "shooting": 129,
+          "passing": 126,
+          "agility": 131,
+          "defending": 67,
+          "physical": 94
+        },
+        "detailed": {
+          "acceleration": 133,
+          "aggression": 97,
+          "agility": 128,
+          "awareness": 68,
+          "ball_control": 136,
+          "balance": 111,
+          "crossing": 115,
+          "curve": 121,
+          "dribbling": 135,
+          "finishing": 135,
+          "free_kick": 111,
+          "gk_diving": 27,
+          "gk_kicking": 26,
+          "gk_positioning": 29,
+          "handling": 31,
+          "heading": 88,
+          "jumping": 91,
+          "long_passing": 121,
+          "long_shot": 133,
+          "marking": 65,
+          "penalties": 118,
+          "positioning": 133,
+          "reactions": 137,
+          "reflexes": 33,
+          "shot_power": 119,
+          "slide_tackle": 63,
+          "short_passing": 133,
+          "sprint_speed": 127,
+          "strength": 94,
+          "standing_tackle": 60,
+          "vision": 134,
+          "volleys": 119
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502393"
+      }
+    },
+    {
+      "card_id": "19502695",
+      "fifa_id": 502695,
+      "name": {
+        "short": "Carles Puyol",
+        "original": "Carles Puyol"
+      },
+      "card": {
+        "ovr": 98,
+        "position": "CB",
+        "club": "FC Barcelona",
+        "nation": "Spain",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "holding",
+      "total_stats": 2745,
+      "player_file": "p13038_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 98,
+          "shooting": 72,
+          "passing": 91,
+          "agility": 85,
+          "defending": 128,
+          "physical": 126
+        },
+        "detailed": {
+          "acceleration": 97,
+          "aggression": 126,
+          "agility": 76,
+          "awareness": 132,
+          "ball_control": 87,
+          "balance": 87,
+          "crossing": 89,
+          "curve": 71,
+          "dribbling": 71,
+          "finishing": 54,
+          "free_kick": 68,
+          "gk_diving": 26,
+          "gk_kicking": 22,
+          "gk_positioning": 23,
+          "handling": 21,
+          "heading": 127,
+          "jumping": 121,
+          "long_passing": 97,
+          "long_shot": 62,
+          "marking": 128,
+          "penalties": 80,
+          "positioning": 111,
+          "reactions": 122,
+          "reflexes": 28,
+          "shot_power": 90,
+          "slide_tackle": 127,
+          "short_passing": 109,
+          "sprint_speed": 99,
+          "strength": 129,
+          "standing_tackle": 130,
+          "vision": 78,
+          "volleys": 57
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502695"
+      }
+    },
+    {
+      "card_id": "19502790",
+      "fifa_id": 502790,
+      "name": {
+        "short": "Rivaldo",
+        "original": "Rivaldo"
+      },
+      "card": {
+        "ovr": 98,
+        "position": "LW",
+        "club": "FC Barcelona",
+        "nation": "Brazil",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "secondstriker",
+      "total_stats": 3022,
+      "player_file": "p4231_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 122,
+          "shooting": 122,
+          "passing": 120,
+          "agility": 123,
+          "defending": 64,
+          "physical": 93
+        },
+        "detailed": {
+          "acceleration": 121,
+          "aggression": 82,
+          "agility": 122,
+          "awareness": 58,
+          "ball_control": 129,
+          "balance": 99,
+          "crossing": 125,
+          "curve": 116,
+          "dribbling": 127,
+          "finishing": 124,
+          "free_kick": 114,
+          "gk_diving": 27,
+          "gk_kicking": 30,
+          "gk_positioning": 26,
+          "handling": 25,
+          "heading": 97,
+          "jumping": 95,
+          "long_passing": 108,
+          "long_shot": 127,
+          "marking": 58,
+          "penalties": 113,
+          "positioning": 119,
+          "reactions": 125,
+          "reflexes": 27,
+          "shot_power": 123,
+          "slide_tackle": 58,
+          "short_passing": 125,
+          "sprint_speed": 124,
+          "strength": 100,
+          "standing_tackle": 63,
+          "vision": 123,
+          "volleys": 112
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502790"
+      }
+    },
+    {
+      "card_id": "19502853",
+      "fifa_id": 502853,
+      "name": {
+        "short": "Best",
+        "original": "Best"
+      },
+      "card": {
+        "ovr": 98,
+        "position": "RW",
+        "club": "Manchester United",
+        "nation": "Northern Ireland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "attacking",
+      "total_stats": 3217,
+      "player_file": "p226764_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 135,
+          "shooting": 128,
+          "passing": 122,
+          "agility": 132,
+          "defending": 83,
+          "physical": 91
+        },
+        "detailed": {
+          "acceleration": 136,
+          "aggression": 79,
+          "agility": 132,
+          "awareness": 88,
+          "ball_control": 137,
+          "balance": 121,
+          "crossing": 132,
+          "curve": 111,
+          "dribbling": 137,
+          "finishing": 136,
+          "free_kick": 104,
+          "gk_diving": 27,
+          "gk_kicking": 26,
+          "gk_positioning": 25,
+          "handling": 26,
+          "heading": 112,
+          "jumping": 105,
+          "long_passing": 108,
+          "long_shot": 128,
+          "marking": 76,
+          "penalties": 118,
+          "positioning": 123,
+          "reactions": 129,
+          "reflexes": 28,
+          "shot_power": 126,
+          "slide_tackle": 74,
+          "short_passing": 128,
+          "sprint_speed": 135,
+          "strength": 92,
+          "standing_tackle": 77,
+          "vision": 128,
+          "volleys": 113
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502853"
+      }
+    },
+    {
+      "card_id": "19503199",
+      "fifa_id": 503199,
+      "name": {
+        "short": "van der Sar",
+        "original": "van der Sar"
+      },
+      "card": {
+        "ovr": 98,
+        "position": "GK",
+        "club": "Manchester United",
+        "nation": "Holland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "number1",
+      "total_stats": 2167,
+      "player_file": "p51539_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 124,
+          "shooting": 139,
+          "passing": 134,
+          "agility": 127,
+          "defending": 123,
+          "physical": 111
+        },
+        "detailed": {
+          "acceleration": 67,
+          "aggression": 32,
+          "agility": 81,
+          "awareness": 45,
+          "ball_control": 59,
+          "balance": 75,
+          "crossing": 31,
+          "curve": 38,
+          "dribbling": 28,
+          "finishing": 26,
+          "free_kick": 39,
+          "gk_diving": 124,
+          "gk_kicking": 123,
+          "gk_positioning": 139,
+          "handling": 134,
+          "heading": 36,
+          "jumping": 115,
+          "long_passing": 83,
+          "long_shot": 34,
+          "marking": 30,
+          "penalties": 50,
+          "positioning": 30,
+          "reactions": 124,
+          "reflexes": 127,
+          "shot_power": 47,
+          "slide_tackle": 32,
+          "short_passing": 76,
+          "sprint_speed": 74,
+          "strength": 111,
+          "standing_tackle": 33,
+          "vision": 92,
+          "volleys": 32
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19503199"
+      }
+    },
+    {
+      "card_id": "19503122",
+      "fifa_id": 503122,
+      "name": {
+        "short": "Shevchenko",
+        "original": "Shevchenko"
+      },
+      "card": {
+        "ovr": 97,
+        "position": "ST",
+        "club": "Milan",
+        "nation": "Ukraine",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "secondstriker",
+      "total_stats": 2949,
+      "player_file": "p13128_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 119,
+          "shooting": 125,
+          "passing": 99,
+          "agility": 116,
+          "defending": 61,
+          "physical": 100
+        },
+        "detailed": {
+          "acceleration": 118,
+          "aggression": 85,
+          "agility": 109,
+          "awareness": 60,
+          "ball_control": 120,
+          "balance": 102,
+          "crossing": 87,
+          "curve": 123,
+          "dribbling": 123,
+          "finishing": 129,
+          "free_kick": 123,
+          "gk_diving": 32,
+          "gk_kicking": 25,
+          "gk_positioning": 31,
+          "handling": 24,
+          "heading": 122,
+          "jumping": 109,
+          "long_passing": 88,
+          "long_shot": 119,
+          "marking": 47,
+          "penalties": 120,
+          "positioning": 128,
+          "reactions": 124,
+          "reflexes": 23,
+          "shot_power": 128,
+          "slide_tackle": 47,
+          "short_passing": 105,
+          "sprint_speed": 121,
+          "strength": 107,
+          "standing_tackle": 49,
+          "vision": 99,
+          "volleys": 122
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19503122"
+      }
+    },
+    {
+      "card_id": "19502854",
+      "fifa_id": 502854,
+      "name": {
+        "short": "Keane",
+        "original": "Keane"
+      },
+      "card": {
+        "ovr": 96,
+        "position": "CM",
+        "club": "Manchester United",
+        "nation": "Republic of Ireland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "captain",
+      "total_stats": 2926,
+      "player_file": "p240_PRIMEICON1.png",
+      "stats": {
+        "primary": {
+          "pace": 96,
+          "shooting": 97,
+          "passing": 112,
+          "agility": 105,
+          "defending": 110,
+          "physical": 105
+        },
+        "detailed": {
+          "acceleration": 94,
+          "aggression": 113,
+          "agility": 89,
+          "awareness": 125,
+          "ball_control": 117,
+          "balance": 95,
+          "crossing": 91,
+          "curve": 93,
+          "dribbling": 107,
+          "finishing": 93,
+          "free_kick": 95,
+          "gk_diving": 21,
+          "gk_kicking": 25,
+          "gk_positioning": 27,
+          "handling": 27,
+          "heading": 96,
+          "jumping": 95,
+          "long_passing": 118,
+          "long_shot": 110,
+          "marking": 102,
+          "penalties": 94,
+          "positioning": 118,
+          "reactions": 121,
+          "reflexes": 27,
+          "shot_power": 83,
+          "slide_tackle": 105,
+          "short_passing": 124,
+          "sprint_speed": 98,
+          "strength": 106,
+          "standing_tackle": 123,
+          "vision": 116,
+          "volleys": 78
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502854"
+      }
+    },
+    {
+      "card_id": "19504515",
+      "fifa_id": 504515,
+      "name": {
+        "short": "Maradona",
+        "original": "Maradona"
+      },
+      "card": {
+        "ovr": 96,
+        "position": "CF",
+        "club": "Napoli",
+        "nation": "Argentina",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "attacking",
+      "total_stats": 2553,
+      "player_file": "p190042_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 104,
+          "shooting": 103,
+          "passing": 109,
+          "agility": 110,
+          "defending": 46,
+          "physical": 78
+        },
+        "detailed": {
+          "acceleration": 108,
+          "aggression": 79,
+          "agility": 102,
+          "awareness": 50,
+          "ball_control": 113,
+          "balance": 108,
+          "crossing": 100,
+          "curve": 107,
+          "dribbling": 116,
+          "finishing": 107,
+          "free_kick": 106,
+          "gk_diving": 11,
+          "gk_kicking": 7,
+          "gk_positioning": 14,
+          "handling": 15,
+          "heading": 72,
+          "jumping": 81,
+          "long_passing": 108,
+          "long_shot": 105,
+          "marking": 33,
+          "penalties": 97,
+          "positioning": 103,
+          "reactions": 111,
+          "reflexes": 8,
+          "shot_power": 100,
+          "slide_tackle": 41,
+          "short_passing": 112,
+          "sprint_speed": 101,
+          "strength": 77,
+          "standing_tackle": 47,
+          "vision": 116,
+          "volleys": 98
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19504515"
+      }
+    },
+    {
+      "card_id": "19502187",
+      "fifa_id": 502187,
+      "name": {
+        "short": "Pele",
+        "original": "Pelé"
+      },
+      "card": {
+        "ovr": 95,
+        "position": "CF",
+        "club": "Muller Iceon United",
+        "nation": "Brazil",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "agility",
+      "total_stats": 2425,
+      "player_file": "p190043_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 102,
+          "shooting": 98,
+          "passing": 95,
+          "agility": 100,
+          "defending": 59,
+          "physical": 73
+        },
+        "detailed": {
+          "acceleration": 101,
+          "aggression": 58,
+          "agility": 99,
+          "awareness": 67,
+          "ball_control": 102,
+          "balance": 97,
+          "crossing": 91,
+          "curve": 85,
+          "dribbling": 101,
+          "finishing": 102,
+          "free_kick": 88,
+          "gk_diving": 10,
+          "gk_kicking": 13,
+          "gk_positioning": 15,
+          "handling": 7,
+          "heading": 91,
+          "jumping": 91,
+          "long_passing": 92,
+          "long_shot": 96,
+          "marking": 53,
+          "penalties": 91,
+          "positioning": 98,
+          "reactions": 101,
+          "reflexes": 7,
+          "shot_power": 97,
+          "slide_tackle": 47,
+          "short_passing": 98,
+          "sprint_speed": 103,
+          "strength": 75,
+          "standing_tackle": 51,
+          "vision": 100,
+          "volleys": 98
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502187"
+      }
+    },
+    {
+      "card_id": "19502188",
+      "fifa_id": 502188,
+      "name": {
+        "short": "Maradona",
+        "original": "Maradona"
+      },
+      "card": {
+        "ovr": 94,
+        "position": "CAM",
+        "club": "Napoli",
+        "nation": "Argentina",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "dribbling",
+      "total_stats": 2319,
+      "player_file": "p190042_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 91,
+          "shooting": 93,
+          "passing": 96,
+          "agility": 98,
+          "defending": 44,
+          "physical": 76
+        },
+        "detailed": {
+          "acceleration": 95,
+          "aggression": 76,
+          "agility": 93,
+          "awareness": 47,
+          "ball_control": 100,
+          "balance": 100,
+          "crossing": 91,
+          "curve": 97,
+          "dribbling": 101,
+          "finishing": 99,
+          "free_kick": 96,
+          "gk_diving": 11,
+          "gk_kicking": 7,
+          "gk_positioning": 14,
+          "handling": 15,
+          "heading": 69,
+          "jumping": 80,
+          "long_passing": 93,
+          "long_shot": 95,
+          "marking": 31,
+          "penalties": 92,
+          "positioning": 94,
+          "reactions": 97,
+          "reflexes": 8,
+          "shot_power": 85,
+          "slide_tackle": 40,
+          "short_passing": 97,
+          "sprint_speed": 87,
+          "strength": 75,
+          "standing_tackle": 45,
+          "vision": 101,
+          "volleys": 88
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502188"
+      }
+    },
+    {
+      "card_id": "19502764",
+      "fifa_id": 502764,
+      "name": {
+        "short": "Eusebio",
+        "original": "Eusébio"
+      },
+      "card": {
+        "ovr": 94,
+        "position": "ST",
+        "club": "SL Benfica",
+        "nation": "Portugal",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "attacking",
+      "total_stats": 2402,
+      "player_file": "p190049_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 97,
+          "shooting": 103,
+          "passing": 89,
+          "agility": 99,
+          "defending": 49,
+          "physical": 81
+        },
+        "detailed": {
+          "acceleration": 97,
+          "aggression": 75,
+          "agility": 98,
+          "awareness": 41,
+          "ball_control": 99,
+          "balance": 95,
+          "crossing": 89,
+          "curve": 83,
+          "dribbling": 103,
+          "finishing": 103,
+          "free_kick": 87,
+          "gk_diving": 12,
+          "gk_kicking": 10,
+          "gk_positioning": 15,
+          "handling": 6,
+          "heading": 97,
+          "jumping": 91,
+          "long_passing": 87,
+          "long_shot": 103,
+          "marking": 44,
+          "penalties": 99,
+          "positioning": 104,
+          "reactions": 103,
+          "reflexes": 14,
+          "shot_power": 104,
+          "slide_tackle": 38,
+          "short_passing": 92,
+          "sprint_speed": 98,
+          "strength": 80,
+          "standing_tackle": 43,
+          "vision": 90,
+          "volleys": 102
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502764"
+      }
+    },
+    {
+      "card_id": "19502182",
+      "fifa_id": 502182,
+      "name": {
+        "short": "Ronaldinho",
+        "original": "Ronaldinho"
+      },
+      "card": {
+        "ovr": 93,
+        "position": "CAM",
+        "club": "FC Barcelona",
+        "nation": "Brazil",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "ball control",
+      "total_stats": 2280,
+      "player_file": "p28130_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 96,
+          "shooting": 93,
+          "passing": 93,
+          "agility": 98,
+          "defending": 38,
+          "physical": 80
+        },
+        "detailed": {
+          "acceleration": 99,
+          "aggression": 70,
+          "agility": 98,
+          "awareness": 27,
+          "ball_control": 100,
+          "balance": 90,
+          "crossing": 92,
+          "curve": 91,
+          "dribbling": 100,
+          "finishing": 98,
+          "free_kick": 91,
+          "gk_diving": 8,
+          "gk_kicking": 14,
+          "gk_positioning": 7,
+          "handling": 15,
+          "heading": 55,
+          "jumping": 86,
+          "long_passing": 90,
+          "long_shot": 93,
+          "marking": 38,
+          "penalties": 93,
+          "positioning": 92,
+          "reactions": 98,
+          "reflexes": 15,
+          "shot_power": 90,
+          "slide_tackle": 32,
+          "short_passing": 96,
+          "sprint_speed": 93,
+          "strength": 85,
+          "standing_tackle": 43,
+          "vision": 97,
+          "volleys": 84
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502182"
+      }
+    },
+    {
+      "card_id": "19502189",
+      "fifa_id": 502189,
+      "name": {
+        "short": "Ronaldo",
+        "original": "Ronaldo"
+      },
+      "card": {
+        "ovr": 93,
+        "position": "ST",
+        "club": "Real Madrid",
+        "nation": "Brazil",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "attacking",
+      "total_stats": 2268,
+      "player_file": "p37576_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 95,
+          "shooting": 97,
+          "passing": 81,
+          "agility": 94,
+          "defending": 49,
+          "physical": 80
+        },
+        "detailed": {
+          "acceleration": 96,
+          "aggression": 59,
+          "agility": 89,
+          "awareness": 44,
+          "ball_control": 98,
+          "balance": 82,
+          "crossing": 73,
+          "curve": 84,
+          "dribbling": 99,
+          "finishing": 101,
+          "free_kick": 90,
+          "gk_diving": 14,
+          "gk_kicking": 6,
+          "gk_positioning": 13,
+          "handling": 7,
+          "heading": 86,
+          "jumping": 82,
+          "long_passing": 73,
+          "long_shot": 93,
+          "marking": 40,
+          "penalties": 95,
+          "positioning": 100,
+          "reactions": 99,
+          "reflexes": 7,
+          "shot_power": 96,
+          "slide_tackle": 39,
+          "short_passing": 88,
+          "sprint_speed": 95,
+          "strength": 93,
+          "standing_tackle": 48,
+          "vision": 85,
+          "volleys": 94
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502189"
+      }
+    },
+    {
+      "card_id": "19502759",
+      "fifa_id": 502759,
+      "name": {
+        "short": "Gullit",
+        "original": "Gullit"
+      },
+      "card": {
+        "ovr": 93,
+        "position": "CM",
+        "club": "Milan",
+        "nation": "Holland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "vision",
+      "total_stats": 2540,
+      "player_file": "p214100_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 91,
+          "shooting": 95,
+          "passing": 97,
+          "agility": 92,
+          "defending": 85,
+          "physical": 89
+        },
+        "detailed": {
+          "acceleration": 89,
+          "aggression": 89,
+          "agility": 80,
+          "awareness": 88,
+          "ball_control": 98,
+          "balance": 87,
+          "crossing": 90,
+          "curve": 89,
+          "dribbling": 96,
+          "finishing": 95,
+          "free_kick": 92,
+          "gk_diving": 6,
+          "gk_kicking": 13,
+          "gk_positioning": 13,
+          "handling": 14,
+          "heading": 96,
+          "jumping": 87,
+          "long_passing": 102,
+          "long_shot": 97,
+          "marking": 81,
+          "penalties": 90,
+          "positioning": 97,
+          "reactions": 102,
+          "reflexes": 12,
+          "shot_power": 99,
+          "slide_tackle": 79,
+          "short_passing": 99,
+          "sprint_speed": 93,
+          "strength": 91,
+          "standing_tackle": 89,
+          "vision": 98,
+          "volleys": 89
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502759"
+      }
+    },
+    {
+      "card_id": "19502765",
+      "fifa_id": 502765,
+      "name": {
+        "short": "Schmeichel",
+        "original": "Schmeichel"
+      },
+      "card": {
+        "ovr": 92,
+        "position": "GK",
+        "club": "Manchester United",
+        "nation": "Denmark",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "reflexes",
+      "total_stats": 1657,
+      "player_file": "p190053_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 96,
+          "shooting": 94,
+          "passing": 91,
+          "agility": 98,
+          "defending": 92,
+          "physical": 81
+        },
+        "detailed": {
+          "acceleration": 55,
+          "aggression": 61,
+          "agility": 51,
+          "awareness": 40,
+          "ball_control": 38,
+          "balance": 46,
+          "crossing": 35,
+          "curve": 27,
+          "dribbling": 31,
+          "finishing": 34,
+          "free_kick": 34,
+          "gk_diving": 96,
+          "gk_kicking": 92,
+          "gk_positioning": 94,
+          "handling": 91,
+          "heading": 41,
+          "jumping": 80,
+          "long_passing": 36,
+          "long_shot": 28,
+          "marking": 23,
+          "penalties": 40,
+          "positioning": 34,
+          "reactions": 92,
+          "reflexes": 98,
+          "shot_power": 40,
+          "slide_tackle": 22,
+          "short_passing": 38,
+          "sprint_speed": 48,
+          "strength": 90,
+          "standing_tackle": 20,
+          "vision": 79,
+          "volleys": 23
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502765"
+      }
+    },
+    {
+      "card_id": "19502183",
+      "fifa_id": 502183,
+      "name": {
+        "short": "van Nistelrooy",
+        "original": "van Nistelrooy"
+      },
+      "card": {
+        "ovr": 90,
+        "position": "ST",
+        "club": "Manchester United",
+        "nation": "Holland",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "finishing",
+      "total_stats": 2108,
+      "player_file": "p10264_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 85,
+          "shooting": 95,
+          "passing": 72,
+          "agility": 83,
+          "defending": 39,
+          "physical": 83
+        },
+        "detailed": {
+          "acceleration": 85,
+          "aggression": 80,
+          "agility": 77,
+          "awareness": 23,
+          "ball_control": 82,
+          "balance": 75,
+          "crossing": 74,
+          "curve": 80,
+          "dribbling": 88,
+          "finishing": 100,
+          "free_kick": 78,
+          "gk_diving": 11,
+          "gk_kicking": 5,
+          "gk_positioning": 7,
+          "handling": 15,
+          "heading": 88,
+          "jumping": 80,
+          "long_passing": 57,
+          "long_shot": 85,
+          "marking": 27,
+          "penalties": 91,
+          "positioning": 98,
+          "reactions": 98,
+          "reflexes": 9,
+          "shot_power": 97,
+          "slide_tackle": 34,
+          "short_passing": 81,
+          "sprint_speed": 86,
+          "strength": 88,
+          "standing_tackle": 39,
+          "vision": 72,
+          "volleys": 98
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502183"
+      }
+    },
+    {
+      "card_id": "19502761",
+      "fifa_id": 502761,
+      "name": {
+        "short": "Giggs",
+        "original": "Giggs"
+      },
+      "card": {
+        "ovr": 90,
+        "position": "LM",
+        "club": "Manchester United",
+        "nation": "Wales",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "ball control",
+      "total_stats": 2214,
+      "player_file": "p241_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 92,
+          "shooting": 83,
+          "passing": 96,
+          "agility": 91,
+          "defending": 50,
+          "physical": 62
+        },
+        "detailed": {
+          "acceleration": 93,
+          "aggression": 61,
+          "agility": 85,
+          "awareness": 52,
+          "ball_control": 99,
+          "balance": 85,
+          "crossing": 99,
+          "curve": 89,
+          "dribbling": 95,
+          "finishing": 84,
+          "free_kick": 91,
+          "gk_diving": 14,
+          "gk_kicking": 15,
+          "gk_positioning": 6,
+          "handling": 12,
+          "heading": 60,
+          "jumping": 68,
+          "long_passing": 95,
+          "long_shot": 81,
+          "marking": 42,
+          "penalties": 89,
+          "positioning": 96,
+          "reactions": 90,
+          "reflexes": 6,
+          "shot_power": 76,
+          "slide_tackle": 50,
+          "short_passing": 98,
+          "sprint_speed": 91,
+          "strength": 60,
+          "standing_tackle": 52,
+          "vision": 95,
+          "volleys": 85
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502761"
+      }
+    },
+    {
+      "card_id": "19502766",
+      "fifa_id": 502766,
+      "name": {
+        "short": "Stoichkov",
+        "original": "Stoichkov"
+      },
+      "card": {
+        "ovr": 90,
+        "position": "LW",
+        "club": "FC Barcelona",
+        "nation": "Bulgaria",
+        "tier": "Prime Icon",
+        "background_code": "B4",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "secondstriker",
+      "total_stats": 2330,
+      "player_file": "p4833_ICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 97,
+          "shooting": 93,
+          "passing": 91,
+          "agility": 93,
+          "defending": 50,
+          "physical": 87
+        },
+        "detailed": {
+          "acceleration": 99,
+          "aggression": 98,
+          "agility": 93,
+          "awareness": 48,
+          "ball_control": 96,
+          "balance": 84,
+          "crossing": 95,
+          "curve": 93,
+          "dribbling": 96,
+          "finishing": 97,
+          "free_kick": 85,
+          "gk_diving": 11,
+          "gk_kicking": 11,
+          "gk_positioning": 5,
+          "handling": 11,
+          "heading": 82,
+          "jumping": 83,
+          "long_passing": 88,
+          "long_shot": 91,
+          "marking": 35,
+          "penalties": 91,
+          "positioning": 93,
+          "reactions": 91,
+          "reflexes": 12,
+          "shot_power": 91,
+          "slide_tackle": 46,
+          "short_passing": 90,
+          "sprint_speed": 95,
+          "strength": 82,
+          "standing_tackle": 54,
+          "vision": 94,
+          "volleys": 90
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19502766"
+      }
+    },
+    {
+      "card_id": "19504340",
+      "fifa_id": 504340,
+      "name": {
+        "short": "Maradona",
+        "original": "Maradona"
+      },
+      "card": {
+        "ovr": 100,
+        "position": "CAM",
+        "club": "Napoli",
+        "nation": "Argentina",
+        "tier": "WC Icon",
+        "background_code": "B5",
+        "season": "FIFA Mobile 19 (Season 3)"
+      },
+      "skill_boost": "attacking",
+      "total_stats": 3386,
+      "player_file": "p190042_PRIMEICON2.png",
+      "stats": {
+        "primary": {
+          "pace": 134,
+          "shooting": 132,
+          "passing": 134,
+          "agility": 136,
+          "defending": 72,
+          "physical": 105
+        },
+        "detailed": {
+          "acceleration": 140,
+          "aggression": 106,
+          "agility": 130,
+          "awareness": 75,
+          "ball_control": 140,
+          "balance": 138,
+          "crossing": 122,
+          "curve": 129,
+          "dribbling": 140,
+          "finishing": 134,
+          "free_kick": 128,
+          "gk_diving": 36,
+          "gk_kicking": 32,
+          "gk_positioning": 39,
+          "handling": 40,
+          "heading": 97,
+          "jumping": 110,
+          "long_passing": 133,
+          "long_shot": 136,
+          "marking": 59,
+          "penalties": 122,
+          "positioning": 135,
+          "reactions": 132,
+          "reflexes": 33,
+          "shot_power": 133,
+          "slide_tackle": 67,
+          "short_passing": 140,
+          "sprint_speed": 128,
+          "strength": 103,
+          "standing_tackle": 72,
+          "vision": 140,
+          "volleys": 117
+        }
+      },
+      "links": {
+        "renderz": "https://renderz.app/19/player/19504340"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+FIFA MOBILE 19 - ICONS
+Total: 34 | Source: RenderZ /19/player/{card_id}
+
+19500584 | Icon         89 RW   | Luis Figo                | acceleration   | Portugal
+19502190 | Icon         89 GK   | Yashin                   | number1        | Russia
+19502762 | Icon         89 RB   | Zanetti                  | reactions      | Argentina
+19500586 | Icon         88 CB   | Desailly                 | aggression     | France
+19502184 | Icon         88 LW   | Overmars                 | speed          | Holland
+19502191 | Icon         88 CB   | Maldini                  | marking        | Italy
+19502767 | Icon         88 CDM  | Petit                    | interceptions  | France
+19500588 | Icon         87 ST   | Larsson                  | shot power     | Sweden
+19502185 | Icon         87 CB   | Campbell                 | strength       | England
+19500587 | Icon         86 GK   | Lehmann                  | diving         | Germany
+19502186 | Icon         86 CDM  | Gattuso                  | holding        | Italy
+19500585 | Icon         85 CAM  | Litmanen                 | dribbling      | Finland
+19502763 | Icon         85 ST   | Crespo                   | agility        | Argentina
+19502768 | Icon         85 CAM  | Nakata                   | long shoots    | Japan
+19503121 | Prime Icon   99 CDM  | Matthaus                 | holding        | Germany
+19502393 | Prime Icon   98 CAM  | Cruyff                   | counter        | Holland
+19502695 | Prime Icon   98 CB   | Carles Puyol             | holding        | Spain
+19502790 | Prime Icon   98 LW   | Rivaldo                  | secondstriker  | Brazil
+19502853 | Prime Icon   98 RW   | Best                     | attacking      | Northern Ireland
+19503199 | Prime Icon   98 GK   | van der Sar              | number1        | Holland
+19503122 | Prime Icon   97 ST   | Shevchenko               | secondstriker  | Ukraine
+19502854 | Prime Icon   96 CM   | Keane                    | captain        | Republic of Ireland
+19504515 | Prime Icon   96 CF   | Maradona                 | attacking      | Argentina
+19502187 | Prime Icon   95 CF   | Pele                     | agility        | Brazil
+19502188 | Prime Icon   94 CAM  | Maradona                 | dribbling      | Argentina
+19502764 | Prime Icon   94 ST   | Eusebio                  | attacking      | Portugal
+19502182 | Prime Icon   93 CAM  | Ronaldinho               | ball control   | Brazil
+19502189 | Prime Icon   93 ST   | Ronaldo                  | attacking      | Brazil
+19502759 | Prime Icon   93 CM   | Gullit                   | vision         | Holland
+19502765 | Prime Icon   92 GK   | Schmeichel               | reflexes       | Denmark
+19502183 | Prime Icon   90 ST   | van Nistelrooy           | finishing      | Holland
+19502761 | Prime Icon   90 LM   | Giggs                    | ball control   | Wales
+19502766 | Prime Icon   90 LW   | Stoichkov                | secondstriker  | Bulgaria
+19504340 | WC Icon     100 CAM  | Maradona                 | attacking      | Argentina
